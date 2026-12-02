@@ -46,7 +46,24 @@ class Simple {
 		}
 };
 
+void delete_arr(char *buf) {
+	delete [] buf;
+	buf = nullptr;
+};
+void show_arr(char *buf) {
+	cout << buf << ' ';
+	cout << endl;
+}
+
 int main() {
+	char *buf = new char[5];
+	for(auto i = 0 ; i < 5 ; ++i) {
+		buf[i] = 'a' + i;
+	}
+	show_arr(buf);
+	delete_arr(buf);
+	show_arr(buf);
+
 #if 0
 	Simple *simple = new Simple[5];
 	for(int i = 0 ; i < 5 ; ++i) {
