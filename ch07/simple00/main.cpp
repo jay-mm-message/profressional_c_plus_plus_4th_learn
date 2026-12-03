@@ -52,6 +52,7 @@ int main() {
 	u32 row = 3;
 	u32 col = 5;
 	cout << "heap: " << row << ", " << col << ", begin" <<endl;
+	Book::cnt = 0;
 	Book ** book = create_arr(row, col);
 	free_arr(book, row);
 	cout << "heap: " << row << ", " << col << ", finish" <<endl;
@@ -59,6 +60,22 @@ int main() {
 	cout << "vector content: " << row << ", " << col << ", begin" << endl;
 	vector<vector<Book>> book2 = create_vec(row, col);
 	cout << "vector content: " << row << ", " << col << ", finish" << endl;
+
+	cout << "Book ** book3: " << row << ", " << col << ", begin" << endl;
+	Book::cnt = 0;
+	Book ** book3 = new Book*[row];
+	for(u32 r = 0 ; r < row ; ++r) {
+		book3[r] = new Book[col];
+	}
+	cout << endl;
+	for(u32 r = 0 ; r < row ; ++r) {
+		delete [] book3[r];
+		book3[r] = nullptr;
+	}
+	delete [] book3;
+	book3 = nullptr;
+
+	cout << "Book ** book3: " << row << ", " << col << ", finish" << endl;
 
 	cout << endl;
 	return 0;
