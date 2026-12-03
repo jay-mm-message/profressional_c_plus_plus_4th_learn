@@ -18,6 +18,15 @@ class Book {
 
 u32 Book::cnt = 0;
 
+vector<vector<Book>> create_vec(u32 row, u32 col) {
+	cout << "vector<vector<Book>> create_vec" << endl;
+	vector<vector<Book>> book(col);
+	for(u32 r = 0 ; r < row ; ++r) {
+		book[r].reserve(col);
+	}
+	return book;
+}
+
 Book ** create_arr(u32 row, u32 col) {
 	Book ** book = new Book*[row];
 	for(u32 r = 0 ; r < row ; ++r) {
@@ -39,9 +48,10 @@ int main() {
 	u32 row = 3;
 	u32 col = 5;
 	cout << "begin: test" << endl;
-	Book ** book = create_arr(row, col);
-	cout << endl;
-	free_arr(book, row);
+	//Book ** book = create_arr(row, col);
+	//cout << endl;
+	//free_arr(book, row);
+	vector<vector<Book>> book = create_vec(row, col);
 	cout << "finish: test" << endl;
 	cout << endl;
 	return 0;
