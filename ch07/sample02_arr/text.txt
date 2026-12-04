@@ -1,0 +1,27 @@
+Learn software engineering by building real projects, studying the fundamentals, and using AI to guide rather than replace your thinking.
+
+Start with fundamentals and a roadmap
+Choose one language and learn the basics: Practice functions, objects, and iteration, then make small programs that solve problems you care about. "Pick a language and learn how to use it in a rudimentary fashion until you can understand how functions work, objects, and iteration"
+
+Use a roadmap to fill gaps: A roadmap can help organize topics, but pair the theory with hands-on work so concepts stick. "Yeah definitely, but these are all theory so learn then practice coding with AI, use AI like a teacher then do project, coding is like math you should do projects to learn concepts."
+
+Learn by building and improving
+Make projects without leaning on tutorials: Start small, then add users, deployment, and polish as your skills grow. "Once you are comfortable with outlining the simple problems you want to solve, and writing code that formalises and solves them, then you want to start thinking about the users and how they will interact with your software"
+
+Study real code and architecture: Explore a small open-source project and make a change; larger projects reveal design decisions through practical problems. "architecture mostly shows up when a project gets big enough to hurt. also try picking a small open source repo, read how its split into files, then change something in it. u learn way more than from diagrams"
+
+Use AI as a tutor, not a substitute: Try solving the problem yourself first, then ask for hints or explanations and review any generated code carefully. "Try to struggle through building things yourself asking AI to be a tutor, never giving you the answer but only guiding you to help practice."
+
+Keep expectations grounded
+Learn what you need, when you need it: Build skills through work or projects instead of trying to study every technology at once. "I learn what I need when I need it at work. Trying to cram for things you never use is pointless, its enough to know that it exist and what problem it may be useful for."
+
+Treat a job as a separate challenge: People in these threads describe entry-level hiring as competitive, so learning can be worthwhile even if it does not quickly lead to a role. "It’s not impossible, but very hard at the moment. The only way in without education is to be incredibly good at this upfront, up to actually contributing to open source, being active in some communities, putting effort into networking etc."
+
+Communities for Further Discussion
+r/learnprogramming
+
+r/CodingForBeginners
+
+r/softwareengineer
+
+In short, build things yourself, learn fundamentals as they become useful, and use tools like AI to deepen your understanding rather than skip practice.
