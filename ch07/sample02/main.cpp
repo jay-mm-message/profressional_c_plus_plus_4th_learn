@@ -22,7 +22,7 @@ vector<vector<Book>> create_vec(u32 row, u32 col) {
 	cout << "vector<vector<Book>> create_vec" << endl;
 	vector<vector<Book>> book(col);
 	for(u32 r = 0 ; r < row ; ++r) {
-		book[r].reserve(col);
+		book[r].resize(col);
 	}
 	return book;
 }
