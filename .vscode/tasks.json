@@ -4,10 +4,24 @@
         {
             "label": "C++17: Build",
             "type": "process",
-            "command": "/bin/bash",
+            //"command": "/bin/bash",
+			"command": "/usr/bin/g++",
+            // "args": [
+            //     "-c",
+            //     "shopt -s nullglob; files=( *.cpp ); if (( ${#files[@]} == 0 )); then echo 'ERROR: No .cpp files found'; exit 1; fi; echo '===== BUILD ====='; printf 'Compiling: %s\\n' \"${files[@]}\"; g++ -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -fsanitize=address,undefined -fno-omit-frame-pointer -o app \"${files[@]}\""
+            // ],
             "args": [
-                "-c",
-                "shopt -s nullglob; files=( *.cpp ); if (( ${#files[@]} == 0 )); then echo 'ERROR: No .cpp files found'; exit 1; fi; echo '===== BUILD ====='; printf 'Compiling: %s\\n' \"${files[@]}\"; g++ -std=c++17 -Wall -Wextra -Wpedantic -g -O0 -fsanitize=address,undefined -fno-omit-frame-pointer -o app \"${files[@]}\""
+                "-std=c++17",
+                "-Wall",
+                "-Wextra",
+                "-Wpedantic",
+                "-g",
+                "-O0",
+                "-fsanitize=address,undefined",
+                "-fno-omit-frame-pointer",
+                "${file}",
+                "-o",
+                "${fileDirname}/app"
             ],
             "options": {
                 "cwd": "${fileDirname}"
@@ -25,13 +39,19 @@
             "label": "C++17: Build",
             "command": "/usr/bin/clang++",
            	"args": [
+                "-c",
+                "g++",
                 "-std=c++17",
                 "-Wall",
                 "-Wextra",
+                "-Wpedantic",
                 "-g",
-                "${file}",
+                "-O0",
+                "-fsanitize=address,undefined",
+                "-fno-omit-frame-pointer",
                 "-o",
-                "${fileDirname}/app"
+                "${fileDirname}/app",
+                "${file}",
             ],
             "options": {
                 "cwd": "${fileDirname}"
