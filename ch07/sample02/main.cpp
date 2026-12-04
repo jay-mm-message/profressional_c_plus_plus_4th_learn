@@ -20,7 +20,7 @@ u32 Book::cnt = 0;
 
 vector<vector<Book>> create_vec(u32 row, u32 col) {
 	cout << "vector<vector<Book>> create_vec" << endl;
-	vector<vector<Book>> book(col);
+	vector<vector<Book>> book(row, vector<Book> col);
 	for(u32 r = 0 ; r < row ; ++r) {
 		book[r].resize(col);
 	}
